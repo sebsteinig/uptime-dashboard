@@ -1,7 +1,7 @@
 url: https://apps.copernicus-climate.eu/methane-explorer/
-status: up
-code: 200
-responseTime: 683
-lastUpdated: 2026-12-18T18:02:47.207Z
+status: down
+code: 503
+responseTime: 932
+lastUpdated: 2026-12-18T18:57:55.357Z
 startTime: 2026-03-03T17:30:30.822Z
 generator: Upptime <https://github.com/upptime/upptime>
