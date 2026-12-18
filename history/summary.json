@@ -111,7 +111,7 @@
     "dailyMinutesDown": {
       "2026-03-31": 50,
       "2026-04-04": 45,
-      "2026-12-18": 954,
+      "2026-12-18": 962,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -316,16 +316,16 @@
     "url": "https://apps.copernicus-climate.eu/methane-explorer/",
     "icon": "https://icons.duckduckgo.com/ip3/apps.copernicus-climate.eu.ico",
     "slug": "methane-explorer-dev",
-    "status": "down",
-    "uptime": "99.06%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.06%",
+    "status": "up",
+    "uptime": "99.05%",
+    "uptimeDay": "99.41%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.05%",
     "time": 1063,
-    "timeDay": 1702,
-    "timeWeek": 1099,
-    "timeMonth": 1238,
+    "timeDay": 1559,
+    "timeWeek": 1091,
+    "timeMonth": 1235,
     "timeYear": 1063,
     "dailyMinutesDown": {
       "2026-03-06": 528,
@@ -334,7 +334,7 @@
       "2026-10-13": 265,
       "2026-11-09": 230,
       "2026-11-10": 714,
-      "2026-12-18": 1
+      "2026-12-18": 9
     }
   },
   {
@@ -342,17 +342,17 @@
     "url": "https://apps.atmosphere.copernicus.eu/zarr-globe",
     "icon": "https://icons.duckduckgo.com/ip3/apps.atmosphere.copernicus.eu.ico",
     "slug": "zarr-globe-website",
-    "status": "down",
+    "status": "up",
     "uptime": "90.99%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "90.99%",
-    "time": 1013,
-    "timeDay": 2113,
-    "timeWeek": 1844,
-    "timeMonth": 1651,
-    "timeYear": 1013,
+    "time": 1014,
+    "timeDay": 2050,
+    "timeWeek": 1840,
+    "timeMonth": 1652,
+    "timeYear": 1014,
     "dailyMinutesDown": {
       "2026-07-07": 1315,
       "2026-07-06": 1440,
@@ -383,7 +383,7 @@
       "2026-10-07": 18,
       "2026-11-09": 245,
       "2026-11-10": 713,
-      "2026-12-18": 1
+      "2026-12-18": 8
     }
   },
   {
@@ -433,7 +433,7 @@
       "2026-07-10": 1440,
       "2026-07-09": 1440,
       "2026-07-08": 203,
-      "2026-12-18": 954,
+      "2026-12-18": 962,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
