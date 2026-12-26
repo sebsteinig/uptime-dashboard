@@ -81,9 +81,9 @@
     "slug": "vairify-measurements-api",
     "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "40.00%",
-    "uptimeWeek": "91.43%",
-    "uptimeMonth": "98.03%",
+    "uptimeDay": "39.44%",
+    "uptimeWeek": "91.35%",
+    "uptimeMonth": "98.01%",
     "uptimeYear": "99.65%",
     "time": 950,
     "timeDay": 446,
@@ -93,7 +93,7 @@
     "dailyMinutesDown": {
       "2026-11-13": 505,
       "2026-11-12": 135,
-      "2026-12-26": 847,
+      "2026-12-26": 855,
       "2026-12-25": 17
     }
   },
@@ -116,7 +116,7 @@
     "dailyMinutesDown": {
       "2026-03-31": 50,
       "2026-04-04": 45,
-      "2026-12-26": 847,
+      "2026-12-26": 855,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -452,7 +452,7 @@
       "2026-07-10": 1440,
       "2026-07-09": 1440,
       "2026-07-08": 203,
-      "2026-12-26": 848,
+      "2026-12-26": 855,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -628,17 +628,17 @@
     "url": "https://gws.gplates.org/reconstruct/reconstruct_points/?lats=49&lons=6&times=102.6,97.2,91.9,86.7,80.8,75,69,66,61,56,51.9,44.5,39.5,35.9,31,25.6,19.5,14.9,10.5,3.1,0",
     "icon": "https://icons.duckduckgo.com/ip3/gws.gplates.org.ico",
     "slug": "gplates-reconstruct-api",
-    "status": "down",
+    "status": "up",
     "uptime": "98.18%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.33%",
+    "uptimeDay": "99.43%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "98.31%",
     "uptimeYear": "98.18%",
-    "time": 2553,
-    "timeDay": 6399,
-    "timeWeek": 1888,
-    "timeMonth": 1404,
-    "timeYear": 2553,
+    "time": 2552,
+    "timeDay": 5479,
+    "timeWeek": 1854,
+    "timeMonth": 1400,
+    "timeYear": 2552,
     "dailyMinutesDown": {
       "2026-04-26": 63,
       "2026-04-28": 29,
@@ -721,7 +721,7 @@
       "2026-12-01": 22,
       "2026-12-04": 391,
       "2026-12-05": 318,
-      "2026-12-26": 1
+      "2026-12-26": 8
     }
   }
 ]
